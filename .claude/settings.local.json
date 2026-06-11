@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git fetch *)",
+      "Bash(git ls-remote *)",
+      "Bash(git branch *)",
+      "Bash(New-Item -ItemType File -Path README.md -Force)",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType File -Path .gitignore -Force)",
+      "Bash(Get-ChildItem -Force)",
+      "Bash(Select-Object Name, Length)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
